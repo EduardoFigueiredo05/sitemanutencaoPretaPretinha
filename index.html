@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preta Pretinha - Em Manutenção</title>
+    
+    <!-- Fonte amigável e acessível do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Variáveis de Cores baseadas na Logo */
+        :root {
+            --cor-fundo: #FDB913; /* Amarelo da logo */
+            --cor-texto: #1a1a1a; /* Preto suave para leitura */
+            --cor-destaque: #D12F5D; /* Rosa inspirado no vestido */
+            --cor-branco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--cor-fundo);
+            font-family: 'Open Sans', sans-serif;
+            color: var(--cor-texto);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: var(--cor-branco);
+            max-width: 500px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border: 4px solid var(--cor-texto); /* Borda preta estilo desenho */
+        }
+
+        .logo-img {
+            max-width: 200px; /* Ajuste o tamanho da logo aqui */
+            height: auto;
+            margin-bottom: 20px;
+            /* Se a logo não tiver fundo transparente, isso ajuda a arredondar: */
+            border-radius: 50%; 
+        }
+
+        h1 {
+            font-family: 'Fredoka', sans-serif; /* Fonte arredondada e divertida */
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: var(--cor-texto);
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .destaque-texto {
+            font-weight: 600;
+            color: var(--cor-destaque);
+        }
+
+        .contato-box {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px dashed var(--cor-fundo);
+        }
+
+        .btn-contato {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: var(--cor-branco);
+            background-color: var(--cor-destaque);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform 0.2s ease, background-color 0.2s;
+        }
+
+        .btn-contato:hover {
+            transform: scale(1.05);
+            background-color: #b01c46;
+        }
+
+        /* Acessibilidade: Foco visível para navegação por teclado */
+        a:focus {
+            outline: 3px solid var(--cor-texto);
+            outline-offset: 2px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <!-- Substitua 'logo.png' pelo caminho real do arquivo da sua logo -->
+        <img src="logo.png" alt="Logo Preta Pretinha: círculo amarelo com o nome escrito à mão e desenho de uma menina negra sorrindo de vestido rosa" class="logo-img">
+        
+        <h1>Um novo espaço está nascendo!</h1>
+        
+        <p>
+            Estamos reformulando nossa casa digital para trazer mais acessibilidade, inclusão e conteúdo sobre a diversidade e o movimento negro.
+        </p>
+
+        <p class="destaque-texto">
+            Voltaremos em breve com muitas novidades.
+        </p>
+
+        <div class="contato-box">
+            <p style="margin-bottom: 5px; font-size: 0.95rem;">Precisa falar com a gente agora?</p>
+            <!-- Substitua pelo email ou redes sociais reais -->
+            <a href="mailto:contato@pretapretinha.com.br" class="btn-contato">Envie um E-mail</a>
+            <br><br>
+            <!-- Link opcional para redes sociais -->
+            <a href="#" style="color: var(--cor-texto); font-weight: bold;">Siga nosso Instagram</a>
+        </div>
+    </main>
+
+</body>
+</html>
